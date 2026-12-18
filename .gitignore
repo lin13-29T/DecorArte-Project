@@ -1,0 +1,22 @@
+# Compilados y builds
+build/
+dist/
+target/
+out/
+bin/
+*.class
+*.jar
+*.war
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+nbproject/private/
+
+# Logs y temporales
+*.log
+*.tmp
